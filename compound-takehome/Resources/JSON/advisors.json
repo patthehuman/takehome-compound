@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Alice",
+    "custodians": [
+      {
+        "name": "Schwab",
+        "repId": "1271"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Bob",
+    "custodians": [
+      {
+        "name": "Fidelity",
+        "repId": "8996"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Carmen",
+    "custodians": [
+      {
+        "name": "Schwab",
+        "repId": "9883"
+      },
+      {
+        "name": "Fidelity",
+        "repId": "8996"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Randall",
+    "custodians": [
+      {
+        "name": "Schwab",
+        "repId": "1271"
+      },
+      {
+        "name": "Fidelity",
+        "repId": "8996"
+      }
+    ]
+  }
+]
